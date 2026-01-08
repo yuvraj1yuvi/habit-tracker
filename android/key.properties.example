@@ -1,0 +1,4 @@
+storePassword=habit123
+keyPassword=habit123
+keyAlias=upload
+storeFile=upload-keystore.jks
